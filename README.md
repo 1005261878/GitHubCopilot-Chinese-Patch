@@ -15,7 +15,7 @@
 
 ## 快速开始（普通用户）
 
-1. 到右侧 **[Releases](../../releases)** 下载最新的便携包 `GitHubCopilot中文1.7.0.zip`。
+1. 到右侧 **[Releases](../../releases)** 下载最新的便携包 `GitHubCopilot-Chinese-1.7.0.zip`。
 2. 解压到任意目录。
 3. **先从屏幕右下角系统托盘完全退出 GitHub Copilot**（Copilot 在运行时汉化不生效）。
 4. 双击 `GitHubCopilotChinese.exe` 启动，界面即为中文。
