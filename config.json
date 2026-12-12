@@ -1,6 +1,7 @@
 {
   "appPath": "F:\\GitHub Copilot\\github.exe",
   "language": "zh-CN",
+  "debugPort": 9223,
   "captureUntranslated": false,
   "auditIntervalSeconds": 8
 }

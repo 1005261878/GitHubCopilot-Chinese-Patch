@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const VERSION = '1.7.0-jy.1';
+  const VERSION = '1.7.0-jy.2';
   if (window.__githubCopilotChineseVersion === VERSION) return;
   window.__githubCopilotChineseVersion = VERSION;
 
@@ -63,6 +63,17 @@
     "Step-by-step collaboration":"分步协作","Plan":"计划","Plan first, execute when ready":"先制定计划，准备好后再执行","Autopilot":"自动驾驶","End-to-end execution without interruption":"不间断地端到端执行",
     "Chat":"聊天","Group by":"分组方式","Project":"项目","Status":"状态","Last updated":"最近更新",
     "Start session in":"在以下项目中开始会话","Add project from":"从以下来源添加项目","Local folder or repository…":"本地文件夹或仓库…","GitHub repository…":"GitHub 仓库…","Repository URL…":"仓库网址…","Resume remote session…":"恢复远程会话…","Add files...":"添加文件…","Add folder...":"添加文件夹…"
+  })) zh.set(key, value);
+  // 1.7.0 入门向导(Get started)卡片补译
+  for (const [key, value] of Object.entries({
+    "Get started":"开始使用","Add a project":"添加项目","Getting started progress":"入门进度","Computer":"电脑",
+    "Open a terminal or browser":"打开终端或浏览器","Connect a GitHub repository or folder":"连接 GitHub 仓库或文件夹",
+    "Run commands or validate changes in the browser":"运行命令或在浏览器中验证更改",
+    "Create a pull request":"创建拉取请求","Available when a repository session has changes and no open pull request":"当仓库会话有更改且没有进行中的拉取请求时可用",
+    "Turn on agent merge":"开启代理合并","Available after you open a pull request":"打开拉取请求后可用",
+    "Customize the app":"自定义应用","Connect your tools and add skills":"连接工具并添加技能",
+    "Create your own canvas":"创建专属画布","Build a custom canvas with /create-canvas":"用 /create-canvas 构建自定义画布",
+    "Not completed.":"未完成","Completed ·":"已完成 ·"
   })) zh.set(key, value);
   for (const [key, value] of Object.entries({
     "Model provider status checked: 2 connected.":"模型提供商状态已检查：已连接 2 个。","No models configured":"尚未配置模型","Sync from the endpoint or add one by ID.":"从端点同步模型，或按 ID 添加模型。","Browse catalog":"浏览模型目录","Add model by ID":"按 ID 添加模型","Refresh catalog":"刷新模型目录",
@@ -406,7 +417,10 @@
   fragmentZh.set('Show the GitHub Copilot icon in the', '在以下位置显示 GitHub Copilot 图标：');
   fragmentZh.set('system tray', '系统托盘');
   fragmentZh.set('action', '操作');
-  fragmentZh.set('without shortcut', '未设置快捷键');  for (const [key, value] of Object.entries({
+  fragmentZh.set('without shortcut', '未设置快捷键');
+  fragmentZh.set('of', '/');
+  fragmentZh.set('complete', '已完成');
+  for (const [key, value] of Object.entries({
     "Choose when new local sessions ask before running tools. Use":"选择新的本地会话在运行工具前何时询问。使用",
     "Prefix added to generated branch names. Use":"添加到生成分支名称前的前缀。使用",
     "for your GitHub login.":"代表你的 GitHub 登录名。",
